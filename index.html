@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Zirkel">
+  <meta name="theme-color" content="#111418">
+  <title>Zirkel-Timer</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Einstellungen -->
+  <main id="setup" class="screen">
+    <h1>Zirkel-Timer</h1>
+    <div class="settings">
+      <div class="row" data-key="work">
+        <span class="label">Übungszeit</span>
+        <div class="stepper"><button class="minus" aria-label="weniger">−</button><output></output><button class="plus" aria-label="mehr">+</button></div>
+      </div>
+      <div class="row" data-key="rest">
+        <span class="label">Pausenzeit</span>
+        <div class="stepper"><button class="minus" aria-label="weniger">−</button><output></output><button class="plus" aria-label="mehr">+</button></div>
+      </div>
+      <div class="row" data-key="exercises">
+        <span class="label">Übungen</span>
+        <div class="stepper"><button class="minus" aria-label="weniger">−</button><output></output><button class="plus" aria-label="mehr">+</button></div>
+      </div>
+      <div class="row" data-key="rounds">
+        <span class="label">Runden</span>
+        <div class="stepper"><button class="minus" aria-label="weniger">−</button><output></output><button class="plus" aria-label="mehr">+</button></div>
+      </div>
+      <div class="row" data-key="roundRest">
+        <span class="label">Rundenpause</span>
+        <div class="stepper"><button class="minus" aria-label="weniger">−</button><output></output><button class="plus" aria-label="mehr">+</button></div>
+      </div>
+      <div class="row" data-key="prep">
+        <span class="label">Vorbereitung</span>
+        <div class="stepper"><button class="minus" aria-label="weniger">−</button><output></output><button class="plus" aria-label="mehr">+</button></div>
+      </div>
+    </div>
+    <p id="total" class="total"></p>
+    <button id="start" class="big primary">Start</button>
+  </main>
+
+  <!-- Training -->
+  <main id="run" class="screen hidden">
+    <div id="phase" class="phase">Vorbereitung</div>
+    <div id="time" class="time">0:10</div>
+    <div id="info" class="info"></div>
+    <div class="bar"><div id="barFill"></div></div>
+    <div id="next" class="next"></div>
+    <div id="remaining" class="remaining"></div>
+    <div class="controls">
+      <button id="stop" class="ctl">Stopp</button>
+      <button id="pause" class="ctl primary">Pause</button>
+      <button id="skip" class="ctl">Weiter</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
